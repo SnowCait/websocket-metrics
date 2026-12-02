@@ -35,5 +35,8 @@
     "typescript-eslint": "^8.71.0",
     "vitest": "^5.0.2",
     "ws": "^8.22.0"
+  },
+  "allowScripts": {
+    "fsevents": false
   }
 }
