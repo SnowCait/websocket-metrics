@@ -1,7 +1,12 @@
 {
   "name": "websocket-metrics",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "description": "Measures WebSocket application payload bytes and message counts in the browser.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SnowCait/websocket-metrics.git"
+  },
   "type": "module",
   "sideEffects": false,
   "exports": {
